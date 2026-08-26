@@ -1,39 +1,43 @@
 # Agentic Code Reviewer
 
-AI-powered code review MVP. Submit source code and receive a structured review covering bugs, security, quality, suggestions, and an overall score.
+An AI-powered code review application that analyzes source code and provides structured feedback on bugs, security issues, code quality, and improvement suggestions.
 
-## Backend
+## Features
 
-Python + FastAPI. The API calls Google Gemini and returns JSON.
+- AI-powered code analysis
+- Bug detection
+- Security issue detection
+- Code quality analysis
+- Improvement suggestions
+- Review score
+- Support for programming languages
+- FastAPI backend
+- Interactive web interface
 
-### Setup
+## How It Works
 
-```bash
-cd backend
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
+1. User selects a programming language.
+2. User pastes the source code.
+3. The frontend sends the code to the FastAPI backend.
+4. The AI review service analyzes the code.
+5. The application returns structured review findings and suggestions.
 
-Copy `.env.example` to `.env` in the project root and set `GEMINI_API_KEY`.
+## Tech Stack
 
-### Run
+- Python
+- FastAPI
+- Gemini API
+- HTML
+- CSS
+- JavaScript
+- REST API
 
-```bash
-cd backend
-uvicorn main:app --reload
-```
+## Project Structure
 
-- Health: [http://127.0.0.1:8000/health](http://127.0.0.1:8000/health)
-- Docs: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
-
-### Review endpoint
-
-`POST /review`
-
-```json
-{
-  "language": "python",
-  "code": "print('hello')"
-}
-```
+```text
+agentic-code-reviewer/
+├── backend/
+├── frontend/
+├── .env.example
+├── .gitignore
+└── README.md
